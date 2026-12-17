@@ -26,7 +26,7 @@ The objective was to understand and implement Git best practices, including repo
 
  4. Project Structure
 
-
+   ![Project structure](screenshots/Project-structure.png)
 
  5. Git Branching Strategy
 
