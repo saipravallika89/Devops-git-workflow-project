@@ -26,28 +26,6 @@ The objective was to understand and implement Git best practices, including repo
 
  4. Project Structure
 
-devops-git-workflow-project/
-│
-├── README.md
-├── .gitignore
-│
-├── scripts/
-│   └── deploy.sh
-│
-├── docs/
-│   ├── git-workflow.md
-│   ├── development-notes.md
-│   └── health-check.md
-│
-└── screenshots/
-    ├── 01-github-repository.png
-    ├── 02-main-branch.png
-    ├── 03-dev-branch.png
-    ├── 04-feature-branch.png
-    ├── 05-pull-request.png
-    ├── 06-merged-pull-request.png
-    ├── 07-git-commit-history.png
-    └── 08-git-tag.png
 
 
  5. Git Branching Strategy
