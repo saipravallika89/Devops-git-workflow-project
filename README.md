@@ -114,7 +114,7 @@ This tag identifies the first documented release of the project.
 
  9.1 GitHub Repository
 
-![GitHub Repository](screenshots/01-github-repository.png)
+![GitHub Repository](screenshots/1-github-repository.png)
 
  9.2 Main Branch
 
@@ -138,7 +138,7 @@ This tag identifies the first documented release of the project.
 
  9.7 Git Commit History
 
-![Git Commit History](screenshots/07-git-commit-history.png)
+![Git Commit History](screenshots/09-git-commit-history.png)
 
 9.8 Git Version Tag
 
