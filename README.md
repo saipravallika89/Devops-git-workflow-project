@@ -128,6 +128,8 @@ This tag identifies the first documented release of the project.
 
 ![Feature Branch](screenshots/04-feature-branch.png)
 
+![Feature Branch](screenshots/04-feature-health-check.png)
+
  9.5 Pull Request Creation
 
 ![Pull Request](screenshots/05-pull-request.png)
